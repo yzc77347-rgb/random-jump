@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>正在跳转...</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            padding-top: 40%;
+            background-color: #f2f2f2;
+        }
+        p { color: #666; font-size: 16px; }
+    </style>
+</head>
+<body>
+    <p>正在为您随机分配方案...</p>
+    <p>请稍候</p>
+
+    <script>
+        // 你的6个链接
+        const links = [
+            "https://cli.im/share/r32gQL8",
+            "https://cli.im/share/RtmiVNF",
+            "https://cli.im/share/SlRHhCM",
+            "https://cli.im/share/bFIguwY",
+            "https://cli.im/share/ASGqq7T",
+            "https://cli.im/share/J41ZYSu"
+        ];
+
+        // 随机逻辑
+        const randomIndex = Math.floor(Math.random() * links.length);
+        
+        // 直接跳转 (replace不会在浏览器留下历史记录，用户体验更好)
+        window.location.replace(links[randomIndex]);
+    </script>
+</body>
+</html>
